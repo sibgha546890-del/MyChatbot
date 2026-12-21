@@ -20,9 +20,9 @@ Technology Used
 Testing
 
 The chatbot was tested with different user inputs and responded successfully.
- Install Python on your computer.
- Open the project folder in VS Code.
- Open the terminal.
-Run the following command:
+1. Install Python on your computer.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Run the following command:
 
 python chatbot.py
